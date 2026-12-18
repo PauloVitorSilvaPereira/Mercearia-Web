@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Mercearia</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="pagina-login">
+
+    <main class="container">
+
+        <div class="row justify-content-center align-items-center min-vh-100">
+
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+
+                <div class="card login-card">
+
+                    <div class="card-body p-4">
+
+                        <!-- Identificação do sistema -->
+                        <header class="text-center mb-4">
+
+                            <i class="bi bi-shop fs-1"></i>
+
+                            <h1 class="h2">Mercearia</h1>
+
+                            <p>Sistema de gerenciamento</p>
+
+                        </header>
+
+                        <h2 class="h5 text-center mb-4">
+                            Acesse sua conta
+                        </h2>
+
+                        <!-- Formulário de login -->
+                        <form id="formLogin">
+
+                            <div class="mb-3">
+
+                                <label for="login" class="form-label">
+                                    Login
+                                </label>
+
+                                <input type="text"
+                                    class="form-control"
+                                    id="login"
+                                    name="login"
+                                    placeholder="Digite seu login"
+                                    autocomplete="username"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label for="senha" class="form-label">
+                                    Senha
+                                </label>
+
+                                <input type="password"
+                                    class="form-control"
+                                    id="senha"
+                                    name="senha"
+                                    placeholder="Digite sua senha"
+                                    autocomplete="current-password"
+                                    required>
+
+                            </div>
+
+                            <!-- Mensagem de erro -->
+                            <div id="mensagemLogin"
+                                class="alert alert-danger d-none"
+                                role="alert">
+                            </div>
+
+                            <!-- Botão de entrada -->
+                            <button type="submit"
+                                id="btnEntrar"
+                                class="btn btn-success w-100">
+
+                                <i class="bi bi-box-arrow-in-right"></i>
+                                Entrar
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript do login -->
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

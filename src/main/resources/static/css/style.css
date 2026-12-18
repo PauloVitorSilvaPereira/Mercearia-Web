@@ -1,0 +1,293 @@
+/* Mercearia - Etapa 8 */
+
+/* 1. Cores e estilos gerais */
+:root {
+    --verde-primario: #166534;
+    --verde-secundario: #22c55e;
+    --verde-claro: #dcfce7;
+    --fundo: #f3f4f6;
+    --branco: #ffffff;
+    --texto: #1f2937;
+    --borda: #e5e7eb;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* 2. Tela de login */
+.pagina-login {
+    background: linear-gradient(135deg, var(--verde-primario), var(--verde-secundario));
+}
+
+.login-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+    margin: 24px 0;
+}
+
+.login-card .bi-shop {
+    color: var(--verde-primario);
+}
+
+.login-card header p {
+    color: #6b7280;
+}
+
+/* 3. Menu lateral */
+.sidebar {
+    background-color: var(--verde-primario);
+    color: var(--branco);
+}
+
+.sidebar .nav-link {
+    color: var(--branco);
+    border-radius: 8px;
+    padding: 12px;
+    transition: background-color 0.2s;
+}
+
+.sidebar .nav-link i {
+    margin-right: 8px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: var(--branco);
+}
+
+.sidebar .nav-link.active {
+    font-weight: bold;
+}
+
+/* 4. Cabecalho e area principal */
+.conteudo-principal {
+    background-color: var(--fundo);
+    min-width: 0;
+}
+
+.cabecalho {
+    background-color: var(--branco);
+    min-height: 64px;
+    gap: 12px;
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-wrap: anywhere;
+}
+
+.usuario i {
+    color: var(--verde-primario);
+    font-size: 1.5rem;
+}
+
+/* 5. Cartoes */
+.card-modulo,
+.card-gerenciamento {
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card-modulo {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-modulo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.09);
+}
+
+.card-modulo .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+}
+
+.card-modulo .card-body > i {
+    color: var(--verde-primario);
+    background-color: var(--verde-claro);
+    padding: 8px 14px;
+    border-radius: 10px;
+}
+
+.card-modulo p {
+    color: #6b7280;
+}
+
+.card-modulo .btn {
+    margin-top: auto;
+}
+
+.card-gerenciamento .card-body {
+    padding: 24px;
+}
+
+/* 6. Botoes */
+.btn {
+    border-radius: 7px;
+}
+
+.btn-success {
+    --bs-btn-bg: var(--verde-primario);
+    --bs-btn-border-color: var(--verde-primario);
+    --bs-btn-hover-bg: #14532d;
+    --bs-btn-hover-border-color: #14532d;
+    --bs-btn-active-bg: #14532d;
+    --bs-btn-active-border-color: #14532d;
+    --bs-btn-disabled-bg: var(--verde-primario);
+    --bs-btn-disabled-border-color: var(--verde-primario);
+    --bs-btn-focus-shadow-rgb: 22, 101, 52;
+}
+
+.btn-editar {
+    color: #92400e;
+    border-color: #d97706;
+}
+
+.btn-editar:hover {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* 7. Formularios */
+.form-label {
+    font-weight: 500;
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+    border-color: #d1d5db;
+}
+
+.form-control,
+.form-select {
+    border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--verde-secundario);
+    box-shadow: 0 0 0 0.2rem rgba(34, 197, 94, 0.18);
+}
+
+.form-check-input:checked {
+    background-color: var(--verde-primario);
+    border-color: var(--verde-primario);
+}
+
+.input-group-text {
+    background-color: var(--fundo);
+    color: var(--verde-primario);
+}
+
+fieldset {
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* 8. Tabelas */
+.table {
+    --bs-table-color: var(--texto);
+    --bs-table-hover-bg: #f0fdf4;
+    margin-bottom: 16px;
+}
+
+.table thead th {
+    background-color: var(--verde-claro);
+    color: var(--verde-primario);
+    white-space: nowrap;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+}
+
+.table td:last-child {
+    white-space: nowrap;
+}
+
+/* 9. Modais */
+.modal-content {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+    background-color: var(--verde-claro);
+    color: var(--verde-primario);
+    border-radius: 12px 12px 0 0;
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+/* 10. Caixa e entregas */
+.resumo-venda {
+    background-color: var(--verde-claro);
+    color: var(--verde-primario);
+    padding: 16px;
+    border-radius: 8px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* 11. Responsividade */
+@media (max-width: 767.98px) {
+    .sidebar .nav {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+    }
+
+    .sidebar .nav hr {
+        width: 100%;
+        margin: 4px 0;
+    }
+
+    .sidebar .nav-link {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    .conteudo-principal > section {
+        padding: 16px !important;
+    }
+
+    .card-gerenciamento .card-body,
+    .modal-body {
+        padding: 16px;
+    }
+
+    .cabecalho {
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card-modulo,
+    .sidebar .nav-link {
+        transition: none;
+    }
+
+    .card-modulo:hover {
+        transform: none;
+    }
+}
