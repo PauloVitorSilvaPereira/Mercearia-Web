@@ -68,9 +68,9 @@ O sistema é acadêmico, local; não foi preparado para exposição pública (HT
 ## Testes e versionamento
 Os 18 testes foram executados com JUnit, Spring Boot e H2 em modo MySQL (JDBC real).
 Os 12 cenários do plano anterior foram convertidos em testes HTTP automatizados.
-O cenário adicional CT13 revelou um erro de quantidade fracionária, corrigido e retestado.
-O navegador e o MySQL nativo do computador do aluno não foram testados; valide localmente, especialmente a instalação e as ações visuais.
-A compilação foi feita via ECJ para Java 21; a execução direta dos testes retornou OK (18 tests).
+O cenário adicional CT13 revelou um erro de quantidade fracionária, corrigido e retestado. Um segundo bug de empacotamento, que gerava HTTP 404, também foi corrigido.
+O navegador Chromium foi automatizado em uma base H2 isolada: login, cadastros, venda, entrega e logout. O MySQL nativo e a execução no Windows do aluno ainda precisam de validação local.
+A compilação foi feita via ECJ para Java 21; a execução direta dos testes e sua repetição com os JARs portáteis retornaram OK (18 tests).
 Maven convencional necessita acesso às dependências e JDK completo. Não se declara build Maven concluído.
 O repositório Git local foi iniciado e tem commits reais. Não há remoto GitHub configurado.
 Abra o terminal e execute `git log --oneline` e `git status` para evidências.

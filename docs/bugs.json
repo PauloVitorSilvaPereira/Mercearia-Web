@@ -11,5 +11,18 @@
     "fechado_em": "2026-12-17T21:28:35-03:00",
     "correcao": "Desabilitada coerção de decimal para inteiro na desserialização JSON.",
     "evidencia_depois": "docs/evidencias/testes-finais.log"
+  },
+  {
+    "id": 2,
+    "titulo": "JAR portátil sem entradas de diretório",
+    "status": "FECHADO",
+    "aberto_em": "2026-12-17T21:31:46-03:00",
+    "reproducao": "Executar os testes com executar/mercearia.jar",
+    "esperado": "API mapeada e 18 testes aprovados",
+    "obtido": "13 testes HTTP falham com 404",
+    "evidencia_antes": "docs/evidencias/bug-002-antes.log",
+    "fechado_em": "2026-12-17T21:31:50-03:00",
+    "correcao": "Incluídas entradas de todos os diretórios no JAR para a descoberta de classes do Spring.",
+    "evidencia_depois": "docs/evidencias/testes-pacote.log"
   }
 ]

@@ -1,141 +1,37 @@
 JUnit version 4.13.2
-.....2026-12-17T21:31:16.603-03:00  INFO 13 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : Starting JUnitCore v4.13.2 using Java 21.0.13.1 with PID 13 (started by agent in /workspace/scratch/c77a48882b93/MerceariaEtapa9)
-2026-12-17T21:31:16.606-03:00  INFO 13 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : No active profile set, falling back to 1 default profile: "default"
-2026-12-17T21:31:17.321-03:00  INFO 13 --- [MerceariaEtapa9] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
-Dec 17, 2026 9:31:17 PM org.apache.coyote.AbstractProtocol init
+.....2026-12-17T21:31:47.187-03:00  INFO 10 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : Starting JUnitCore v4.13.2 using Java 21.0.13.1 with PID 10 (started by agent in /workspace/scratch/c77a48882b93/MerceariaEtapa9)
+2026-12-17T21:31:47.188-03:00  INFO 10 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : No active profile set, falling back to 1 default profile: "default"
+2026-12-17T21:31:47.856-03:00  INFO 10 --- [MerceariaEtapa9] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+Dec 17, 2026 9:31:47 PM org.apache.coyote.AbstractProtocol init
 INFO: Initializing ProtocolHandler ["http-nio-auto-1"]
-Dec 17, 2026 9:31:17 PM org.apache.catalina.core.StandardService startInternal
+Dec 17, 2026 9:31:47 PM org.apache.catalina.core.StandardService startInternal
 INFO: Starting service [Tomcat]
-Dec 17, 2026 9:31:17 PM org.apache.catalina.core.StandardEngine startInternal
+Dec 17, 2026 9:31:47 PM org.apache.catalina.core.StandardEngine startInternal
 INFO: Starting Servlet engine: [Apache Tomcat/10.1.49]
-Dec 17, 2026 9:31:17 PM org.apache.catalina.core.ApplicationContext log
+Dec 17, 2026 9:31:47 PM org.apache.catalina.core.ApplicationContext log
 INFO: Initializing Spring embedded WebApplicationContext
-2026-12-17T21:31:17.364-03:00  INFO 13 --- [MerceariaEtapa9] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 720 ms
-2026-12-17T21:31:17.464-03:00  INFO 13 --- [MerceariaEtapa9] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
-Dec 17, 2026 9:31:17 PM org.apache.coyote.AbstractProtocol start
+2026-12-17T21:31:47.898-03:00  INFO 10 --- [MerceariaEtapa9] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 675 ms
+2026-12-17T21:31:47.984-03:00  INFO 10 --- [MerceariaEtapa9] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+Dec 17, 2026 9:31:48 PM org.apache.coyote.AbstractProtocol start
 INFO: Starting ProtocolHandler ["http-nio-auto-1"]
-2026-12-17T21:31:17.664-03:00  INFO 13 --- [MerceariaEtapa9] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 46157 (http) with context path '/'
-2026-12-17T21:31:17.671-03:00  INFO 13 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : Started JUnitCore in 1.453 seconds (process running for 2.119)
-.Dec 17, 2026 9:31:18 PM org.apache.catalina.core.ApplicationContext log
+2026-12-17T21:31:48.187-03:00  INFO 10 --- [MerceariaEtapa9] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 46267 (http) with context path '/'
+2026-12-17T21:31:48.195-03:00  INFO 10 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : Started JUnitCore in 1.341 seconds (process running for 1.834)
+.Dec 17, 2026 9:31:48 PM org.apache.catalina.core.ApplicationContext log
 INFO: Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-17T21:31:18.090-03:00  INFO 13 --- [MerceariaEtapa9] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-17T21:31:18.092-03:00  INFO 13 --- [MerceariaEtapa9] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-E.E.E.E.E.E.E.E.E.E.E.E.E2026-12-17T21:31:18.521-03:00  INFO 13 --- [MerceariaEtapa9] [           main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-Dec 17, 2026 9:31:18 PM org.apache.coyote.AbstractProtocol pause
-INFO: Pausing ProtocolHandler ["http-nio-auto-1-46157"]
-2026-12-17T21:31:18.524-03:00  INFO 13 --- [MerceariaEtapa9] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-Dec 17, 2026 9:31:18 PM org.apache.coyote.AbstractProtocol stop
+2026-12-17T21:31:48.537-03:00  INFO 10 --- [MerceariaEtapa9] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-17T21:31:48.539-03:00  INFO 10 --- [MerceariaEtapa9] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+............2026-12-17T21:31:50.068-03:00  INFO 10 --- [MerceariaEtapa9] [           main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+Dec 17, 2026 9:31:50 PM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["http-nio-auto-1-46267"]
+2026-12-17T21:31:50.070-03:00  INFO 10 --- [MerceariaEtapa9] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+Dec 17, 2026 9:31:50 PM org.apache.coyote.AbstractProtocol stop
 INFO: Stopping ProtocolHandler ["http-nio-auto-1"]
-Dec 17, 2026 9:31:18 PM org.apache.catalina.core.StandardService stopInternal
+Dec 17, 2026 9:31:50 PM org.apache.catalina.core.StandardService stopInternal
 INFO: Stopping service [Tomcat]
-Dec 17, 2026 9:31:18 PM org.apache.catalina.core.ApplicationContext log
+Dec 17, 2026 9:31:50 PM org.apache.catalina.core.ApplicationContext log
 INFO: Destroying Spring FrameworkServlet 'dispatcherServlet'
 
-Time: 2.419
-There were 13 failures:
-1) CT02_loginInvalido(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.144+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<401> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.CT02_loginInvalido(ApiIntegracaoTest.java:50)
-2) CT09_estoqueInsuficiente(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.246+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT09_estoqueInsuficiente(ApiIntegracaoTest.java:57)
-3) CT10_entrega(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.284+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT10_entrega(ApiIntegracaoTest.java:58)
-4) CT05_produtoInvalido(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.311+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT05_produtoInvalido(ApiIntegracaoTest.java:53)
-5) CT13_quantidadeFracionaria(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.336+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT13_quantidadeFracionaria(ApiIntegracaoTest.java:63)
-6) CT01_loginValidoESessao(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.369+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT01_loginValidoESessao(ApiIntegracaoTest.java:49)
-7) CT03_permissoes(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/produtos resposta: {"timestamp":"2026-12-18T00:31:18.393+00:00","status":404,"error":"Not Found","path":"/api/produtos"} expected:<401> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.CT03_permissoes(ApiIntegracaoTest.java:51)
-8) CT07_cargo(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.416+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT07_cargo(ApiIntegracaoTest.java:55)
-9) CT12_rollbackFalha(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.435+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT12_rollbackFalha(ApiIntegracaoTest.java:60)
-10) CT11_entregaInvalida(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.454+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT11_entregaInvalida(ApiIntegracaoTest.java:59)
-11) CT08_venda(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.484+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT08_venda(ApiIntegracaoTest.java:56)
-12) CT06_funcionario(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.501+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT06_funcionario(ApiIntegracaoTest.java:54)
-13) CT04_produtoValido(com.mercearia.ApiIntegracaoTest)
-java.lang.AssertionError: /api/login resposta: {"timestamp":"2026-12-18T00:31:18.518+00:00","status":404,"error":"Not Found","path":"/api/login"} expected:<200> but was:<404>
-	at org.junit.Assert.fail(Assert.java:89)
-	at org.junit.Assert.failNotEquals(Assert.java:835)
-	at org.junit.Assert.assertEquals(Assert.java:647)
-	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
-	at com.mercearia.ApiIntegracaoTest.login(ApiIntegracaoTest.java:44)
-	at com.mercearia.ApiIntegracaoTest.CT04_produtoValido(ApiIntegracaoTest.java:52)
+Time: 3.311
 
-FAILURES!!!
-Tests run: 18,  Failures: 13
+OK (18 tests)
 
