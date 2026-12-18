@@ -1,0 +1,46 @@
+JUnit version 4.13.2
+.....2026-12-17T21:27:38.923-03:00  INFO 44 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : Starting JUnitCore v4.13.2 using Java 21.0.13.1 with PID 44 (started by agent in /workspace/scratch/c77a48882b93/MerceariaEtapa9)
+2026-12-17T21:27:38.925-03:00  INFO 44 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : No active profile set, falling back to 1 default profile: "default"
+2026-12-17T21:27:39.586-03:00  INFO 44 --- [MerceariaEtapa9] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+Dec 17, 2026 9:27:39 PM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-nio-auto-1"]
+Dec 17, 2026 9:27:39 PM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Tomcat]
+Dec 17, 2026 9:27:39 PM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet engine: [Apache Tomcat/10.1.49]
+Dec 17, 2026 9:27:39 PM org.apache.catalina.core.ApplicationContext log
+INFO: Initializing Spring embedded WebApplicationContext
+2026-12-17T21:27:39.642-03:00  INFO 44 --- [MerceariaEtapa9] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 683 ms
+2026-12-17T21:27:39.737-03:00  INFO 44 --- [MerceariaEtapa9] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+Dec 17, 2026 9:27:39 PM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-nio-auto-1"]
+2026-12-17T21:27:39.937-03:00  INFO 44 --- [MerceariaEtapa9] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 38111 (http) with context path '/'
+2026-12-17T21:27:39.943-03:00  INFO 44 --- [MerceariaEtapa9] [           main] org.junit.runner.JUnitCore               : Started JUnitCore in 1.343 seconds (process running for 1.897)
+.Dec 17, 2026 9:27:40 PM org.apache.catalina.core.ApplicationContext log
+INFO: Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-17T21:27:40.291-03:00  INFO 44 --- [MerceariaEtapa9] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-17T21:27:40.292-03:00  INFO 44 --- [MerceariaEtapa9] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+....E........2026-12-17T21:27:41.563-03:00  INFO 44 --- [MerceariaEtapa9] [           main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+Dec 17, 2026 9:27:41 PM org.apache.coyote.AbstractProtocol pause
+INFO: Pausing ProtocolHandler ["http-nio-auto-1-38111"]
+2026-12-17T21:27:41.565-03:00  INFO 44 --- [MerceariaEtapa9] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+Dec 17, 2026 9:27:41 PM org.apache.coyote.AbstractProtocol stop
+INFO: Stopping ProtocolHandler ["http-nio-auto-1"]
+Dec 17, 2026 9:27:41 PM org.apache.catalina.core.StandardService stopInternal
+INFO: Stopping service [Tomcat]
+Dec 17, 2026 9:27:41 PM org.apache.catalina.core.ApplicationContext log
+INFO: Destroying Spring FrameworkServlet 'dispatcherServlet'
+
+Time: 3.061
+There was 1 failure:
+1) CT13_quantidadeFracionaria(com.mercearia.ApiIntegracaoTest)
+java.lang.AssertionError: /api/vendas resposta: {"total":5.99,"id":1} expected:<400> but was:<201>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at com.mercearia.ApiIntegracaoTest.req(ApiIntegracaoTest.java:42)
+	at com.mercearia.ApiIntegracaoTest.CT13_quantidadeFracionaria(ApiIntegracaoTest.java:64)
+
+FAILURES!!!
+Tests run: 18,  Failures: 1
+

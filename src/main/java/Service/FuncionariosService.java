@@ -97,8 +97,21 @@ public class FuncionariosService {
             throw new IllegalArgumentException("A senha deve possuir pelo menos 8 caracteres!");
         }
 
+        if (funcionarios.getEmail() == null || !funcionarios.getEmail().matches("[^@\\s]+@[^@\\s]+\\.[^@\\s]+") || funcionarios.getEmail().length() > 150)
+            throw new IllegalArgumentException("E-mail inválido!");
+        if (novo && !cpfValido(cpf)) throw new IllegalArgumentException("CPF inválido!");
         funcionarios.setCpf(cpf);
         funcionarios.setTelefone(telefone);
 
+    }
+
+    private boolean cpfValido(String cpf) {
+        if(cpf.chars().distinct().count()==1) return false;
+        for(int n=9;n<=10;n++){
+            int soma=0;
+            for(int i=0;i<n;i++) soma+=(cpf.charAt(i)-'0')*(n+1-i);
+            if((soma*10%11)%10 != cpf.charAt(n)-'0') return false;
+        }
+        return true;
     }
 }

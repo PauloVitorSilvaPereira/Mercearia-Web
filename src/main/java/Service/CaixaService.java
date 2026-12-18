@@ -77,9 +77,7 @@ public class CaixaService {
                 // Adiciona o frete caso seja uma entrega
                 if (entrega != null) {
 
-                    valorTotal += entrega.getFrete();
-
-                    valorTotal = arredondar(valorTotal);
+                    valorTotal = calculo.calcularTotal(valorTotal, entrega.getFrete());
                 }
 
                 if (valorTotal > 99999.99) {

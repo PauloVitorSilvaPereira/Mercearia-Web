@@ -34,7 +34,7 @@ public class CargosService {
             throw new IllegalArgumentException("A descrição do cargo é obrigatória!");
         }
 
-        if (!Double.isFinite(cargo.getSalario()) || cargo.getSalario() <= 0) {
+        if (!Double.isFinite(cargo.getSalario()) || cargo.getSalario() <= 0 || cargo.getSalario() > 99999.99) {
             throw new IllegalArgumentException("O salário deve ser um número maior que zero!");
         }
 

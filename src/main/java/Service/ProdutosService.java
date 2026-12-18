@@ -55,11 +55,14 @@ public class ProdutosService {
             throw new IllegalArgumentException("O fornecedor é obrigatório!");
         }
 
+        if (produtos.getNome().length() > 45 || produtos.getMarca().length() > 45 || produtos.getFornecedor().length() > 45 || produtos.getPeso().length() > 5) {
+            throw new IllegalArgumentException("Nome, marca, fornecedor ou peso acima do tamanho permitido.");
+        }
         if (produtos.getEstoque() < 0) {
             throw new IllegalArgumentException("O estoque não pode ser negativo!");
         }
 
-        if (!Double.isFinite(produtos.getValor()) || produtos.getValor() <= 0) {
+        if (!Double.isFinite(produtos.getValor()) || produtos.getValor() <= 0 || produtos.getValor() > 99999.99) {
             throw new IllegalArgumentException("O valor deve ser maior que zero!");
         }
 

@@ -98,7 +98,7 @@ INSERT IGNORE INTO cargos(id,cargo,descricao,salario,permissoes) VALUES
 
 -- Contas fictícias LOCAIS: troque a senha antes de uso real.
 INSERT IGNORE INTO usuarios(id,login,senha) VALUES
-(1,'admin',MD5('Admin123!')),(2,'funcionario_teste',MD5('Teste123'));
+(1,'admin','pbkdf2:eFh4Nx064VXcddDJolK6rg==:fvPC4yHQOyY5vdnUCCE+wE/tas6EyT3JwxqzZgR2V4M='),(2,'funcionario_teste','pbkdf2:3XSNkzeYE2lJByzzSeBwkA==:FGeMMBOKdws37JkRiCWnq2GviawZXExTWl7uyg2zOSE=');
 INSERT IGNORE INTO funcionarios(id,nome,cpf,telefone,email,usuarios_id,cargos_id) VALUES
 (1,'Gerente Demo','00000000000','21900000000','gerente@example.invalid',1,1),
 (2,'Caixa Demo','00000000001','21900000001','caixa@example.invalid',2,2);
