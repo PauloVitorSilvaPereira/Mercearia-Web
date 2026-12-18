@@ -2,11 +2,14 @@
   {
     "id": 1,
     "titulo": "Quantidade fracionária truncada pelo JSON",
-    "status": "ABERTO",
+    "status": "FECHADO",
     "aberto_em": "2026-12-17T21:28:29-03:00",
     "reproducao": "POST /api/vendas com quantidade 1.5",
     "esperado": "HTTP 400; estoque preservado",
     "obtido": "HTTP 201 e total 5.99",
-    "evidencia_antes": "docs/evidencias/bug-001-antes.log"
+    "evidencia_antes": "docs/evidencias/bug-001-antes.log",
+    "fechado_em": "2026-12-17T21:28:35-03:00",
+    "correcao": "Desabilitada coerção de decimal para inteiro na desserialização JSON.",
+    "evidencia_depois": "docs/evidencias/testes-finais.log"
   }
 ]
