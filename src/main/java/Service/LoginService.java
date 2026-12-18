@@ -2,7 +2,8 @@ package Service;
 
 import DAO.LoginDAO;
 import Models.Funcionarios;
-import Models.CriptografiaMD5;
+import Models.SenhaSegura;
+import DAO.ConectaDAO;
 import java.sql.SQLException;
 
 public class LoginService {
@@ -26,12 +27,19 @@ public class LoginService {
             throw new IllegalArgumentException("Login ou senha incorretos!");
         }
 
-        String senhaHash = CriptografiaMD5.criptografar(senha);
-
-        if (!senhaHash.equals(funcionario.getSenha())) {
+        if (!SenhaSegura.verificar(senha, funcionario.getSenha())) {
             throw new IllegalArgumentException("Login ou senha incorretos!");
         }
 
+        if (!funcionario.getSenha().startsWith("pbkdf2:")) {
+            try (var conn = new ConectaDAO().connectDB();
+                 var stmt = conn.prepareStatement("UPDATE usuarios SET senha=? WHERE id=? AND senha=?")) {
+                stmt.setString(1, SenhaSegura.hash(senha));
+                stmt.setInt(2, funcionario.getUsuariosId());
+                stmt.setString(3, funcionario.getSenha());
+                stmt.executeUpdate();
+            }
+        }
         funcionario.setSenha(null);
 
         return funcionario;

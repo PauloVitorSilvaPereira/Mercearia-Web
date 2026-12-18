@@ -19,6 +19,11 @@ public class ProdutosService {
             throw new IllegalArgumentException("Funcionario sem permissao!");
         }
 
+        validar(produtos);
+        dao.cadastrarProdutos(produtos);
+    }
+
+    public void validar(Produtos produtos) {
         if (produtos == null) {
             throw new IllegalArgumentException("Produto inválido!");
         }
@@ -58,6 +63,5 @@ public class ProdutosService {
             throw new IllegalArgumentException("O valor deve ser maior que zero!");
         }
 
-        dao.cadastrarProdutos(produtos);
     }
 }

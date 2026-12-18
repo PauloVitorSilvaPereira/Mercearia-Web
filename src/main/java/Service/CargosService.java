@@ -17,6 +17,11 @@ public class CargosService {
             throw new IllegalArgumentException("Funcionario sem permissao!");
         }
 
+        validar(cargo);
+        dao.cadastrarCargo(cargo);
+    }
+
+    public void validar(Cargos cargo) {
         if (cargo == null) {
             throw new IllegalArgumentException("Cargo inválido!");
         }
@@ -33,6 +38,5 @@ public class CargosService {
             throw new IllegalArgumentException("O salário deve ser um número maior que zero!");
         }
 
-        dao.cadastrarCargo(cargo);
     }
 }

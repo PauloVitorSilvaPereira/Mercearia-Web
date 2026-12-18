@@ -4,7 +4,7 @@ import DAO.ConectaDAO;
 import DAO.FuncionariosDAO;
 import DAO.UsuariosDAO;
 import Models.Funcionarios;
-import Models.CriptografiaMD5;
+import Models.SenhaSegura;
 import Models.Sessao;
 import java.sql.Connection;
 import java.sql.SQLException;
@@ -22,6 +22,37 @@ public class FuncionariosService {
             throw new IllegalArgumentException("Funcionario sem permissao!");
         }
 
+        validar(funcionarios, true);
+        String senhaHash = SenhaSegura.hash(funcionarios.getSenha());
+
+        ConectaDAO conecta = new ConectaDAO();
+
+        try (Connection conn = conecta.connectDB()) {
+
+            conn.setAutoCommit(false);
+
+            try {
+
+                int usuarioId = usuariosDAO.cadastrarUsuario(
+                        conn,
+                        funcionarios.getLogin(),
+                        senhaHash
+                );
+
+                funcionarios.setUsuariosId(usuarioId);
+
+                funcionariosDAO.cadastrarFuncionarios(conn, funcionarios);
+
+                conn.commit();
+
+            } catch (SQLException | RuntimeException erro) {
+
+                conn.rollback();
+                throw erro;
+            }
+        }
+    }
+    public void validar(Funcionarios funcionarios, boolean novo) {
         if (funcionarios == null) {
             throw new IllegalArgumentException("Funcionário inválido!");
         }
@@ -61,42 +92,13 @@ public class FuncionariosService {
             throw new IllegalArgumentException("O login é obrigatório!");
         }
 
-        if (funcionarios.getSenha() == null ||
-            funcionarios.getSenha().isBlank() ||
-            funcionarios.getSenha().length() < 8) {
+        if ((novo || (funcionarios.getSenha() != null && !funcionarios.getSenha().isEmpty())) &&
+            (funcionarios.getSenha() == null || funcionarios.getSenha().isBlank() || funcionarios.getSenha().length() < 8)) {
             throw new IllegalArgumentException("A senha deve possuir pelo menos 8 caracteres!");
         }
 
         funcionarios.setCpf(cpf);
         funcionarios.setTelefone(telefone);
 
-        String senhaHash = CriptografiaMD5.criptografar(funcionarios.getSenha());
-
-        ConectaDAO conecta = new ConectaDAO();
-
-        try (Connection conn = conecta.connectDB()) {
-
-            conn.setAutoCommit(false);
-
-            try {
-
-                int usuarioId = usuariosDAO.cadastrarUsuario(
-                        conn,
-                        funcionarios.getLogin(),
-                        senhaHash
-                );
-
-                funcionarios.setUsuariosId(usuarioId);
-
-                funcionariosDAO.cadastrarFuncionarios(conn, funcionarios);
-
-                conn.commit();
-
-            } catch (SQLException | RuntimeException erro) {
-
-                conn.rollback();
-                throw erro;
-            }
-        }
     }
 }

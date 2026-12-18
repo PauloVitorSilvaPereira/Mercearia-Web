@@ -15,6 +15,7 @@ import java.util.Set;
 
 public class CaixaService {
 
+    private final CalculoVenda calculo = new CalculoVenda();
     private final CaixaDAO dao = new CaixaDAO();
     private final EntregasDAO entregasDAO = new EntregasDAO();
 
@@ -176,9 +177,7 @@ public class CaixaService {
                 throw new IllegalArgumentException("Preco invalido!");
             }
 
-            double subTotal = arredondar(
-                    preco * produto.getQuantidade()
-            );
+            double subTotal = calculo.calcularSubtotal(preco, produto.getQuantidade());
 
             if (subTotal > 99999.99) {
                 throw new IllegalArgumentException("Subtotal acima do limite!");
