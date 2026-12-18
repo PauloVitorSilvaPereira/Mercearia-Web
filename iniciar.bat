@@ -9,5 +9,5 @@ if errorlevel 1 (
 )
 echo Abra http://localhost:8080/ depois que o servidor iniciar.
 echo A base mercearia_web deve ter sido criada pelo arquivo database\mercearia.sql.
-powershell -NoProfile -Command "if (-not (Test-Path Env:MYSQL_SENHA)) { $s=Read-Host 'Senha do MySQL (Enter se vazia)' -AsSecureString; $env:MYSQL_SENHA=[System.Net.NetworkCredential]::new('', $s).Password }; & java -cp 'executar/mercearia.jar;executar/lib/*' com.mercearia.MerceariaApplication; exit $LASTEXITCODE"
+powershell -NoProfile -Command "if (-not (Test-Path Env:MYSQL_SENHA)) { $s=Read-Host 'Senha do MySQL (Enter se vazia)' -AsSecureString; $env:MYSQL_SENHA=[System.Net.NetworkCredential]::new('', $s).Password }; & '.\mvnw.cmd' spring-boot:run; exit $LASTEXITCODE"
 pause
