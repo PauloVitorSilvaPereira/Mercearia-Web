@@ -11,7 +11,7 @@ public class CargosDAO {
 
         ConectaDAO conecta = new ConectaDAO();
 
-        String sql = "INSERT INTO cargos (cargo, descricao, salario) VALUES (?, ?, ?)";
+        String sql = "INSERT INTO cargos (cargo, descricao, salario, permissoes) VALUES (?, ?, ?, ?)";
 
         try (Connection conn = conecta.connectDB();
              PreparedStatement stmt = conn.prepareStatement(sql)) {
@@ -19,6 +19,7 @@ public class CargosDAO {
             stmt.setString(1, cargo.getCargo());
             stmt.setString(2, cargo.getDescricao());
             stmt.setDouble(3, cargo.getSalario());
+            stmt.setString(4, cargo.getPermissoes());
 
             stmt.executeUpdate();
         }

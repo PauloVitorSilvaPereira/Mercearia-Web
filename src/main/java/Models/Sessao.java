@@ -8,6 +8,7 @@ public class Sessao {
     private final int idCargo;
     private final String cargo;
     private final String nome;
+    private final String permissoes;
 
     public Sessao(Funcionarios funcionario) {
 
@@ -16,6 +17,7 @@ public class Sessao {
         this.idCargo = funcionario.getCargosId();
         this.cargo = funcionario.getCargo();
         this.nome = funcionario.getNome();
+        this.permissoes = funcionario.getPermissoes();
     }
 
     public int getIdFuncionario() {
@@ -37,4 +39,5 @@ public class Sessao {
     public String getNome() {
         return nome;
     }
+    public String getPermissoes() { return permissoes; }
 }

@@ -10,7 +10,7 @@ public class FuncionariosDAO {
     public void cadastrarFuncionarios(Connection conn, Funcionarios funcionarios)
             throws SQLException {
 
-        String sql = "INSERT INTO funcionarios (nome, cpf, telefone, usuarios_id, cargos_id) VALUES (?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO funcionarios (nome, cpf, telefone, usuarios_id, cargos_id, email) VALUES (?, ?, ?, ?, ?, ?)";
 
         try (PreparedStatement stmt = conn.prepareStatement(sql)) {
 
@@ -19,6 +19,7 @@ public class FuncionariosDAO {
             stmt.setString(3, funcionarios.getTelefone());
             stmt.setInt(4, funcionarios.getUsuariosId());
             stmt.setInt(5, funcionarios.getCargosId());
+            stmt.setString(6, funcionarios.getEmail());
 
             stmt.executeUpdate();
         }

@@ -1,6 +1,7 @@
 package Models;
 
 public class Cargos {
+    private String permissoes = "";
   
     private int id;
     private String cargo;
@@ -40,4 +41,6 @@ public class Cargos {
     }
     
     
+    public String getPermissoes() { return permissoes; }
+    public void setPermissoes(String permissoes) { this.permissoes = permissoes; }
 }

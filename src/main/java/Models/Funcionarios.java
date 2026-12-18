@@ -2,6 +2,8 @@ package Models;
 
 
 public class Funcionarios {
+    private String email;
+    private String permissoes;
     
     private int id;
     private String nome;
@@ -84,4 +86,8 @@ public class Funcionarios {
     public void setCargosId(int cargosId) {
         this.cargosId = cargosId;
     }
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+    public String getPermissoes() { return permissoes; }
+    public void setPermissoes(String permissoes) { this.permissoes = permissoes; }
 }
